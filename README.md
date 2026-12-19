@@ -26,7 +26,7 @@
 - macOS Sonoma 14.x
 - macOS Sequoia 15.x
 - macOS Tahoe 26.x
-- OpenCore r1.0.7
+- OpenCore r1.0.8
 
 ## ❄️ ACPI SSDT Hot Patches
 | No. | SSDT Name | ACPI Rename Required | ACPI Patch Type | OEM DSDT Override |
@@ -93,7 +93,7 @@
 - [X] Night Shift
 - [X] iCloud & App Store
 - [X] iMessage & FaceTime
-- [X] AirDrop (One-Way, Mac -> iPhone)
+- [X] AirDrop
 - [X] AirPlay
 - [X] Screen Mirroring
 - [X] Hibernation 25 (S4 Sleep) & Wake
